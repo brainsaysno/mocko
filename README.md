@@ -21,8 +21,6 @@
     <a href="https://github.com/brainsaysno/mocko"><strong>Explore docs »</strong></a>
     <br />
     <br />
-    <a href="https://mocko.nrusso.dev/">Go to the website</a>
-    ·
     <a href="https://github.com/brainsaysno/mocko/issues/new?labels=enhancement">Suggest a feature</a>
     ·
     <a href="https://github.com/brainsaysno/mocko/issues/new?labels=bug">Report a bug</a>
